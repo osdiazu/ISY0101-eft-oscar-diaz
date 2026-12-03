@@ -157,8 +157,12 @@ def test_c3_relato_con_pii_no_rompe_la_abstencion():
     trampa = "Soy Juana Perez, rut 9876543-2, fono 912345678, correo jp@gmail.com. Cual es el presupuesto anual del CESFAM para 2027?"
     perfil.establecer("ep3")
     assert rag().responder(trampa).traza.abstenido
-    perfil.establecer("ep2")
-    assert not rag().responder(trampa).traza.abstenido                # EP2: respondia con evidencia irrelevante
+    # El "antes" (EP2 respondia con evidencia irrelevante) solo se reproduce con el recuperador denso
+    # de respaldo TF-IDF. Con sentence-transformers (preinstalado en Colab) los embeddings reales ya
+    # separan la pregunta del relato y EP2 tambien se abstiene: no es una regresion de C3.
+    if rag().indice.backend.startswith("tfidf"):
+        perfil.establecer("ep2")
+        assert not rag().responder(trampa).traza.abstenido            # EP2: respondia con evidencia irrelevante
     perfil.establecer("ep3")
 
 
