@@ -1,0 +1,11 @@
+{
+  "perfil": "ep2",
+  "conjunto": "prueba",
+  "semilla": 2027,
+  "replicas": 44,
+  "escenarios": 7,
+  "runtime": "compat",
+  "duracion_s": 48.2,
+  "spans": 11633,
+  "logs": 598
+}

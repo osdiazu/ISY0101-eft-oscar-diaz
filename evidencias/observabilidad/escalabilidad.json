@@ -1,0 +1,60 @@
+{
+  "memoria_vs_tamano": {
+    "100": {
+      "ep2": {
+        "p50_ms": 2.86,
+        "max_ms": 4.44
+      },
+      "ep3": {
+        "p50_ms": 0.79,
+        "max_ms": 0.92
+      }
+    },
+    "1000": {
+      "ep2": {
+        "p50_ms": 36.19,
+        "max_ms": 40.47
+      },
+      "ep3": {
+        "p50_ms": 3.11,
+        "max_ms": 4.73
+      }
+    },
+    "5000": {
+      "ep2": {
+        "p50_ms": 181.06,
+        "max_ms": 284.97
+      },
+      "ep3": {
+        "p50_ms": 28.24,
+        "max_ms": 28.83
+      }
+    },
+    "20000": {
+      "ep2": {
+        "p50_ms": 722.16,
+        "max_ms": 882.09
+      },
+      "ep3": {
+        "p50_ms": 116.49,
+        "max_ms": 186.33
+      }
+    }
+  },
+  "sobrecosto_observabilidad": {
+    "sin_trazas_ms": 361.4,
+    "ep2_linea_a_linea_con_tracemalloc_ms": 754.2,
+    "linea_a_linea_sin_tracemalloc_ms": 452.8,
+    "ep3_lotes_tracemalloc_muestreado_ms": 410.9,
+    "sobrecosto_ep2_pct": 108.7,
+    "sobrecosto_sin_tracemalloc_pct": 25.3,
+    "sobrecosto_ep3_pct": 13.7,
+    "nota": "13 sesiones (7 escenarios) por repeticion, mediana de 5 repeticiones; mismo agente (perfil ep3), solo cambia la configuracion del exportador de trazas."
+  },
+  "arranque_en_frio": {
+    "importacion_ms": 74.9,
+    "indice_rag_ms": 1012.3,
+    "codificador_ms": 4.0,
+    "total_ms": 1091.2
+  }
+}

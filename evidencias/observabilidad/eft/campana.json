@@ -1,0 +1,11 @@
+{
+  "perfil": "eft",
+  "conjunto": "ajuste",
+  "semilla": 7,
+  "replicas": 44,
+  "escenarios": 7,
+  "runtime": "compat",
+  "duracion_s": 27.4,
+  "spans": 12060,
+  "logs": 786
+}

@@ -1,0 +1,11 @@
+{
+  "perfil": "eft",
+  "conjunto": "prueba",
+  "semilla": 2027,
+  "replicas": 44,
+  "escenarios": 7,
+  "runtime": "compat",
+  "duracion_s": 26.6,
+  "spans": 12025,
+  "logs": 748
+}

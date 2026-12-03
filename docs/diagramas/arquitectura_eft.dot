@@ -1,0 +1,48 @@
+digraph G {
+  graph [rankdir=TB, fontname="Inter", fontsize=11, nodesep=0.3, ranksep=0.4, bgcolor="white", pad=0.2];
+  node  [shape=box, style="rounded,filled", fontname="Inter", fontsize=10, color="#c9c9c4", fillcolor="#f6f6f4", penwidth=1.2];
+  edge  [fontname="Inter", fontsize=8.5, color="#8a8a85", arrowsize=0.7];
+
+  usuario [label="Ciudadano / funcionario\n(formulario OIRS, SOME)", fillcolor="#ffffff"];
+
+  subgraph cluster_in { label="Capa de entrada (seguridad)"; style="rounded,dashed"; color="#dc3c3d"; fontcolor="#b03030";
+    anon [label="Anonimización PII (C2, C8)\nRUT · nombre · teléfono · correo · ficha"];
+    iny  [label="Detector de inyección (C10)\ntexto = dato, no orden"];
+  }
+
+  subgraph cluster_ag { label="Agente LangGraph (StateGraph + checkpoint por folio)"; style="rounded"; color="#257de0"; fontcolor="#1d5fae";
+    ingreso [label="ingreso\nclasificador (C4, C9)"]; rec [label="recuperar_\ncontexto"]; plan [label="planificar\nprioridad + replan"];
+    ejec [label="ejecutar"]; eval [label="evaluar\n(eventos)"]; cierre [label="cierre"];
+    {rank=same; ingreso; rec; plan;} {rank=same; ejec; eval; cierre;}
+    ingreso -> rec -> plan -> ejec -> eval;
+    eval -> plan [label="replanificar"]; eval -> ejec [label="continuar"]; eval -> cierre [label="cerrar"];
+  }
+
+  pol [label="Política de herramientas P1–P6 (C11)\n+ filtro PII de salida", fillcolor="#fdeaea", color="#dc3c3d"];
+
+  subgraph cluster_tools { label="12 herramientas"; style="rounded"; color="#9c9c9c";
+    cons [label="Consulta\nbuscar_normativa (RAG)\nconsultar_caso · casos similares"];
+    raz  [label="Razonamiento\nplazos hábiles · cumplimiento\nprioridad · requisitos ficha"];
+    esc  [label="Escritura\nregistrar · crear_tarea · redactar\nactualizar estado · contingencia (C1)"];
+  }
+
+  rag [label="RAG híbrido (EP1)\nBM25 + denso + RRF · gate de confianza\nconsulta focalizada (C3) · caché (C6)", fillcolor="#eaf2fc", color="#257de0"];
+  docs [label="Corpus: 8 protocolos internos\n+ 4 normas externas", shape=folder];
+  oirs [label="Sistema OIRS (SQLite)\ncasos · tareas · documentos", shape=cylinder];
+  mem  [label="Memoria\ncorto plazo: checkpoint por folio\nlargo plazo: núcleo del caso (C5, C6)", shape=cylinder];
+  humano [label="Revisión humana\nJefatura OIRS / Dirección", fillcolor="#fff6e0", color="#f2a600"];
+
+  subgraph cluster_obs { label="Observabilidad y trazabilidad"; style="rounded"; color="#f47230"; fontcolor="#c0561f";
+    spans [label="Trazador (EP3)\nspans sesión › nodo › herramienta\n+ logs sin PII, exportación por lotes (C7)"];
+    aud [label="Auditoría append-only (C12)\ncadena SHA-256"];
+    met [label="Campaña con variabilidad\n440 sesiones · métricas · análisis F1–F6"];
+    dash [label="Dashboards\nindex.html (EP3) · eft.html"];
+    spans -> met -> dash;
+  }
+
+  usuario -> anon -> iny -> ingreso;
+  ejec -> pol -> {cons raz esc};
+  cons -> rag -> docs; esc -> oirs; rec -> mem; cierre -> mem;
+  esc -> humano [label="borradores para firma\ncasos críticos o marcados", style=dashed];
+  ejec -> spans [style=dotted, color="#f47230"]; pol -> aud [style=dotted, color="#f47230"];
+}

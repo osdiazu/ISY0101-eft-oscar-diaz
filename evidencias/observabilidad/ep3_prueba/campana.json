@@ -1,0 +1,11 @@
+{
+  "perfil": "ep3",
+  "conjunto": "prueba",
+  "semilla": 2027,
+  "replicas": 44,
+  "escenarios": 7,
+  "runtime": "compat",
+  "duracion_s": 27.2,
+  "spans": 12025,
+  "logs": 748
+}

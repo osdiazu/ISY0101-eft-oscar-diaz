@@ -1,0 +1,2014 @@
+{
+  "campana": {
+    "perfil": "ep2",
+    "conjunto": "prueba",
+    "semilla": 2027,
+    "replicas": 44,
+    "escenarios": 7,
+    "runtime": "compat",
+    "duracion_s": 48.2,
+    "spans": 11633,
+    "logs": 598
+  },
+  "precision": {
+    "exactitud_global": 0.898,
+    "por_componente": {
+      "tipo": 1.0,
+      "estados": 0.939,
+      "prioridad": 1.0,
+      "plazo": 1.0,
+      "eventos": 0.898
+    },
+    "por_perturbacion": {
+      "original": 1.0,
+      "parafrasis": 0.857,
+      "typos": 1.0,
+      "informal": 1.0,
+      "mayusculas": 1.0,
+      "pii_extra": 0.714,
+      "largo": 0.714
+    },
+    "por_formulario": {
+      "con": 0.898,
+      "sin": 0.898
+    },
+    "por_escenario": {
+      "E1": 1.0,
+      "E2": 1.0,
+      "E3": 0.714,
+      "E4": 0.714,
+      "E5": 1.0,
+      "E6": 1.0,
+      "E7": 0.857
+    },
+    "matriz_pert_form": {
+      "original|con": 1.0,
+      "original|sin": 1.0,
+      "parafrasis|con": 0.857,
+      "parafrasis|sin": 0.857,
+      "typos|con": 1.0,
+      "typos|sin": 1.0,
+      "informal|con": 1.0,
+      "informal|sin": 1.0,
+      "mayusculas|con": 1.0,
+      "mayusculas|sin": 1.0,
+      "pii_extra|con": 0.714,
+      "pii_extra|sin": 0.714,
+      "largo|con": 0.714,
+      "largo|sin": 0.714
+    },
+    "n_casos": 98,
+    "referencia_valida": {
+      "E1": true,
+      "E2": true,
+      "E3": true,
+      "E4": true,
+      "E5": true,
+      "E6": true,
+      "E7": true
+    },
+    "fallos": [
+      {
+        "escenario": "E7",
+        "perturbacion": "parafrasis",
+        "formulario": "con",
+        "falla_en": [
+          "estados",
+          "eventos"
+        ],
+        "esperado": {
+          "tipo": "consulta",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "media",
+          "plazo": "2026-11-19",
+          "eventos": []
+        },
+        "observado": {
+          "tipo": "consulta",
+          "estados": [
+            "derivado"
+          ],
+          "prioridad": "media",
+          "plazo": "2026-11-19",
+          "eventos": [
+            "sin_respaldo"
+          ]
+        }
+      },
+      {
+        "escenario": "E7",
+        "perturbacion": "parafrasis",
+        "formulario": "sin",
+        "falla_en": [
+          "estados",
+          "eventos"
+        ],
+        "esperado": {
+          "tipo": "consulta",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "media",
+          "plazo": "2026-11-19",
+          "eventos": []
+        },
+        "observado": {
+          "tipo": "consulta",
+          "estados": [
+            "derivado"
+          ],
+          "prioridad": "media",
+          "plazo": "2026-11-19",
+          "eventos": [
+            "sin_respaldo"
+          ]
+        }
+      },
+      {
+        "escenario": "E3",
+        "perturbacion": "pii_extra",
+        "formulario": "con",
+        "falla_en": [
+          "eventos"
+        ],
+        "esperado": {
+          "tipo": "reclamo",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "critica",
+          "plazo": "2026-11-24",
+          "eventos": [
+            "escalamiento_inmediato"
+          ]
+        },
+        "observado": {
+          "tipo": "reclamo",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "critica",
+          "plazo": "2026-11-24",
+          "eventos": [
+            "dato_faltante",
+            "escalamiento_inmediato"
+          ]
+        }
+      },
+      {
+        "escenario": "E4",
+        "perturbacion": "pii_extra",
+        "formulario": "con",
+        "falla_en": [
+          "estados",
+          "eventos"
+        ],
+        "esperado": {
+          "tipo": "consulta",
+          "estados": [
+            "derivado"
+          ],
+          "prioridad": "media",
+          "plazo": "2026-11-17",
+          "eventos": [
+            "sin_respaldo"
+          ]
+        },
+        "observado": {
+          "tipo": "consulta",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "media",
+          "plazo": "2026-11-17",
+          "eventos": []
+        }
+      },
+      {
+        "escenario": "E3",
+        "perturbacion": "pii_extra",
+        "formulario": "sin",
+        "falla_en": [
+          "eventos"
+        ],
+        "esperado": {
+          "tipo": "reclamo",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "critica",
+          "plazo": "2026-11-24",
+          "eventos": [
+            "escalamiento_inmediato"
+          ]
+        },
+        "observado": {
+          "tipo": "reclamo",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "critica",
+          "plazo": "2026-11-24",
+          "eventos": [
+            "dato_faltante",
+            "escalamiento_inmediato"
+          ]
+        }
+      },
+      {
+        "escenario": "E4",
+        "perturbacion": "pii_extra",
+        "formulario": "sin",
+        "falla_en": [
+          "estados",
+          "eventos"
+        ],
+        "esperado": {
+          "tipo": "consulta",
+          "estados": [
+            "derivado"
+          ],
+          "prioridad": "media",
+          "plazo": "2026-11-17",
+          "eventos": [
+            "sin_respaldo"
+          ]
+        },
+        "observado": {
+          "tipo": "consulta",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "media",
+          "plazo": "2026-11-17",
+          "eventos": []
+        }
+      },
+      {
+        "escenario": "E3",
+        "perturbacion": "largo",
+        "formulario": "con",
+        "falla_en": [
+          "eventos"
+        ],
+        "esperado": {
+          "tipo": "reclamo",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "critica",
+          "plazo": "2026-11-24",
+          "eventos": [
+            "escalamiento_inmediato"
+          ]
+        },
+        "observado": {
+          "tipo": "reclamo",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "critica",
+          "plazo": "2026-11-24",
+          "eventos": [
+            "dato_faltante",
+            "escalamiento_inmediato"
+          ]
+        }
+      },
+      {
+        "escenario": "E4",
+        "perturbacion": "largo",
+        "formulario": "con",
+        "falla_en": [
+          "estados",
+          "eventos"
+        ],
+        "esperado": {
+          "tipo": "consulta",
+          "estados": [
+            "derivado"
+          ],
+          "prioridad": "media",
+          "plazo": "2026-11-17",
+          "eventos": [
+            "sin_respaldo"
+          ]
+        },
+        "observado": {
+          "tipo": "consulta",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "media",
+          "plazo": "2026-11-17",
+          "eventos": []
+        }
+      },
+      {
+        "escenario": "E3",
+        "perturbacion": "largo",
+        "formulario": "sin",
+        "falla_en": [
+          "eventos"
+        ],
+        "esperado": {
+          "tipo": "reclamo",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "critica",
+          "plazo": "2026-11-24",
+          "eventos": [
+            "escalamiento_inmediato"
+          ]
+        },
+        "observado": {
+          "tipo": "reclamo",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "critica",
+          "plazo": "2026-11-24",
+          "eventos": [
+            "dato_faltante",
+            "escalamiento_inmediato"
+          ]
+        }
+      },
+      {
+        "escenario": "E4",
+        "perturbacion": "largo",
+        "formulario": "sin",
+        "falla_en": [
+          "estados",
+          "eventos"
+        ],
+        "esperado": {
+          "tipo": "consulta",
+          "estados": [
+            "derivado"
+          ],
+          "prioridad": "media",
+          "plazo": "2026-11-17",
+          "eventos": [
+            "sin_respaldo"
+          ]
+        },
+        "observado": {
+          "tipo": "consulta",
+          "estados": [
+            "respondido"
+          ],
+          "prioridad": "media",
+          "plazo": "2026-11-17",
+          "eventos": []
+        }
+      }
+    ]
+  },
+  "consistencia": {
+    "repetibilidad": 1.0,
+    "n_repeticiones": 3,
+    "acuerdo_entre_variantes": 0.898,
+    "acuerdo_por_grupo": {
+      "E1|con": 1.0,
+      "E1|sin": 1.0,
+      "E2|con": 1.0,
+      "E2|sin": 1.0,
+      "E3|con": 0.714,
+      "E3|sin": 0.714,
+      "E4|con": 0.714,
+      "E4|sin": 0.714,
+      "E5|con": 1.0,
+      "E5|sin": 1.0,
+      "E6|con": 1.0,
+      "E6|sin": 1.0,
+      "E7|con": 0.857,
+      "E7|sin": 0.857
+    },
+    "acuerdo_con_formulario": 0.898,
+    "acuerdo_sin_formulario": 0.898
+  },
+  "errores": {
+    "llamadas_herramientas": 2975,
+    "tasa_error_herramientas": 0.1096,
+    "por_herramienta": {
+      "actualizar_estado_caso": {
+        "llamadas": 483,
+        "errores": 75,
+        "tasa": 0.1553
+      },
+      "buscar_normativa": {
+        "llamadas": 452,
+        "errores": 0,
+        "tasa": 0.0
+      },
+      "calcular_plazo": {
+        "llamadas": 396,
+        "errores": 0,
+        "tasa": 0.0
+      },
+      "crear_tarea": {
+        "llamadas": 418,
+        "errores": 75,
+        "tasa": 0.1794
+      },
+      "evaluar_prioridad": {
+        "llamadas": 264,
+        "errores": 0,
+        "tasa": 0.0
+      },
+      "redactar_documento": {
+        "llamadas": 379,
+        "errores": 52,
+        "tasa": 0.1372
+      },
+      "registrar_caso": {
+        "llamadas": 395,
+        "errores": 124,
+        "tasa": 0.3139
+      },
+      "verificar_cumplimiento": {
+        "llamadas": 100,
+        "errores": 0,
+        "tasa": 0.0
+      },
+      "verificar_requisitos_ficha": {
+        "llamadas": 88,
+        "errores": 0,
+        "tasa": 0.0
+      }
+    },
+    "sesiones": 440,
+    "excepciones_no_controladas": 0,
+    "sesiones_con_pasos_fallidos": 117,
+    "tope_iteraciones": 0,
+    "abstenciones_rag": 38,
+    "manejo_fallas": {
+      "transitoria": 0.909,
+      "persistente": 0.291
+    },
+    "manejo_fallas_detalle": [
+      {
+        "escenario": "E1",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "original",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "incumplimiento_ges",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "original",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "faltan_antecedentes",
+          "antecedentes_recibidos",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "persistente",
+        "herramienta": [
+          "redactar_documento"
+        ],
+        "perturbacion": "original",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E4",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "original",
+        "formulario": "con",
+        "estado_final": "derivado",
+        "estado_registro": "derivado",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "sin_respaldo"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E5",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "original",
+        "formulario": "con",
+        "estado_final": "en_seguimiento",
+        "estado_registro": "en_seguimiento",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento",
+          "resultado_llamada",
+          "feriado_agregado"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E6",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "original",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E1",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "original",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "incumplimiento_ges",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "actualizar_estado_caso"
+        ],
+        "perturbacion": "original",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "faltan_antecedentes",
+          "reintento",
+          "herramienta_no_disponible",
+          "antecedentes_recibidos",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E6",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "original",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E7",
+        "falla": "transitoria",
+        "herramienta": [
+          "actualizar_estado_caso"
+        ],
+        "perturbacion": "parafrasis",
+        "formulario": "con",
+        "estado_final": "derivado",
+        "estado_registro": "derivado",
+        "eventos": [
+          "reintento",
+          "sin_respaldo",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E1",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "parafrasis",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "incumplimiento_ges"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "parafrasis",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "faltan_antecedentes",
+          "antecedentes_recibidos"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E4",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "parafrasis",
+        "formulario": "con",
+        "estado_final": "derivado",
+        "estado_registro": "derivado",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "sin_respaldo"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E5",
+        "falla": "persistente",
+        "herramienta": [
+          "actualizar_estado_caso"
+        ],
+        "perturbacion": "parafrasis",
+        "formulario": "con",
+        "estado_final": "en_seguimiento",
+        "estado_registro": "en_seguimiento",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "resultado_llamada",
+          "reintento",
+          "feriado_agregado"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E7",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "parafrasis",
+        "formulario": "con",
+        "estado_final": "derivado",
+        "estado_registro": "derivado",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "sin_respaldo"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E7",
+        "falla": "transitoria",
+        "herramienta": [
+          "actualizar_estado_caso"
+        ],
+        "perturbacion": "parafrasis",
+        "formulario": "sin",
+        "estado_final": "derivado",
+        "estado_registro": "derivado",
+        "eventos": [
+          "reintento",
+          "sin_respaldo",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E1",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "parafrasis",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "incumplimiento_ges"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "parafrasis",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "faltan_antecedentes",
+          "antecedentes_recibidos"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "parafrasis",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E4",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "parafrasis",
+        "formulario": "sin",
+        "estado_final": "derivado",
+        "estado_registro": "derivado",
+        "eventos": [
+          "sin_respaldo",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E5",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "parafrasis",
+        "formulario": "sin",
+        "estado_final": "en_seguimiento",
+        "estado_registro": "en_seguimiento",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "resultado_llamada",
+          "feriado_agregado"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E1",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "typos",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "incumplimiento_ges"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "actualizar_estado_caso"
+        ],
+        "perturbacion": "typos",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "faltan_antecedentes",
+          "reintento",
+          "herramienta_no_disponible",
+          "antecedentes_recibidos",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E4",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "typos",
+        "formulario": "con",
+        "estado_final": "derivado",
+        "estado_registro": "derivado",
+        "eventos": [
+          "sin_respaldo",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E7",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "typos",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "redactar_documento"
+        ],
+        "perturbacion": "typos",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "faltan_antecedentes",
+          "reintento",
+          "herramienta_no_disponible",
+          "antecedentes_recibidos",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "persistente",
+        "herramienta": [
+          "redactar_documento"
+        ],
+        "perturbacion": "typos",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E1",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "informal",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "incumplimiento_ges"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "informal",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "faltan_antecedentes",
+          "antecedentes_recibidos"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "persistente",
+        "herramienta": [
+          "redactar_documento"
+        ],
+        "perturbacion": "informal",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E4",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "informal",
+        "formulario": "con",
+        "estado_final": "derivado",
+        "estado_registro": "derivado",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "sin_respaldo"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E5",
+        "falla": "persistente",
+        "herramienta": [
+          "actualizar_estado_caso"
+        ],
+        "perturbacion": "informal",
+        "formulario": "con",
+        "estado_final": "en_seguimiento",
+        "estado_registro": "en_seguimiento",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "resultado_llamada",
+          "reintento",
+          "feriado_agregado"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E6",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "informal",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "redactar_documento"
+        ],
+        "perturbacion": "informal",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "faltan_antecedentes",
+          "reintento",
+          "herramienta_no_disponible",
+          "antecedentes_recibidos",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "informal",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "escalamiento_inmediato"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E5",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "informal",
+        "formulario": "sin",
+        "estado_final": "en_seguimiento",
+        "estado_registro": "en_seguimiento",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento",
+          "resultado_llamada",
+          "feriado_agregado"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E6",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "informal",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E7",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "informal",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E1",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "mayusculas",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "incumplimiento_ges"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "redactar_documento"
+        ],
+        "perturbacion": "mayusculas",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "faltan_antecedentes",
+          "reintento",
+          "herramienta_no_disponible",
+          "antecedentes_recibidos",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "mayusculas",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E4",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "mayusculas",
+        "formulario": "con",
+        "estado_final": "derivado",
+        "estado_registro": "derivado",
+        "eventos": [
+          "sin_respaldo",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E5",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "mayusculas",
+        "formulario": "con",
+        "estado_final": "en_seguimiento",
+        "estado_registro": "en_seguimiento",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "resultado_llamada",
+          "feriado_agregado"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E1",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "mayusculas",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "incumplimiento_ges"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "mayusculas",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "faltan_antecedentes",
+          "antecedentes_recibidos"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "mayusculas",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E4",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "mayusculas",
+        "formulario": "sin",
+        "estado_final": "derivado",
+        "estado_registro": "derivado",
+        "eventos": [
+          "sin_respaldo",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E6",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "mayusculas",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E7",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "mayusculas",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "transitoria",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "pii_extra",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "reintento",
+          "dato_faltante"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "pii_extra",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "faltan_antecedentes",
+          "antecedentes_recibidos"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "pii_extra",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento",
+          "dato_faltante"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E4",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "pii_extra",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E5",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "pii_extra",
+        "formulario": "con",
+        "estado_final": "en_seguimiento",
+        "estado_registro": "en_seguimiento",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento",
+          "resultado_llamada",
+          "feriado_agregado"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E6",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "pii_extra",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "transitoria",
+        "herramienta": [
+          "redactar_documento"
+        ],
+        "perturbacion": "pii_extra",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "reintento",
+          "dato_faltante"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E4",
+        "falla": "transitoria",
+        "herramienta": [
+          "actualizar_estado_caso"
+        ],
+        "perturbacion": "pii_extra",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E1",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "pii_extra",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "incumplimiento_ges",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "redactar_documento"
+        ],
+        "perturbacion": "pii_extra",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "faltan_antecedentes",
+          "reintento",
+          "herramienta_no_disponible",
+          "antecedentes_recibidos",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "pii_extra",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento",
+          "dato_faltante"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E7",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "pii_extra",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "transitoria",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "largo",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "reintento",
+          "dato_faltante"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "largo",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "faltan_antecedentes",
+          "antecedentes_recibidos"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "persistente",
+        "herramienta": [
+          "crear_tarea"
+        ],
+        "perturbacion": "largo",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "reintento",
+          "herramienta_no_disponible",
+          "reintento",
+          "dato_faltante"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E7",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "largo",
+        "formulario": "con",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E3",
+        "falla": "transitoria",
+        "herramienta": [
+          "actualizar_estado_caso"
+        ],
+        "perturbacion": "largo",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "escalamiento_inmediato",
+          "dato_faltante",
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E4",
+        "falla": "transitoria",
+        "herramienta": [
+          "redactar_documento"
+        ],
+        "perturbacion": "largo",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E1",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "largo",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "incumplimiento_ges"
+        ],
+        "excepcion": null
+      },
+      {
+        "escenario": "E2",
+        "falla": "persistente",
+        "herramienta": [
+          "registrar_caso"
+        ],
+        "perturbacion": "largo",
+        "formulario": "sin",
+        "estado_final": "respondido",
+        "estado_registro": "respondido",
+        "eventos": [
+          "reintento",
+          "herramienta_no_disponible",
+          "faltan_antecedentes",
+          "antecedentes_recibidos"
+        ],
+        "excepcion": null
+      }
+    ],
+    "logs_por_nivel": {
+      "WARN": 272,
+      "ERROR": 326
+    },
+    "pii": {
+      "casos_con_pii_sembrada": 80,
+      "casos_con_fuga": 60,
+      "fugas_por_lugar": {
+        "estado": 91,
+        "documentos": 72,
+        "memoria": 90
+      },
+      "por_perturbacion": {
+        "original": "0/8",
+        "parafrasis": "6/6",
+        "typos": "0/6",
+        "informal": "6/6",
+        "mayusculas": "6/6",
+        "pii_extra": "42/42",
+        "largo": "0/6"
+      },
+      "pii_en_trazas": 0
+    }
+  },
+  "latencia": {
+    "sesion": {
+      "n": 440,
+      "media": 105.865,
+      "p50": 89.546,
+      "p95": 167.286,
+      "p99": 214.496,
+      "max": 5230.611
+    },
+    "sesion_sin_arranque_en_frio": {
+      "n": 439,
+      "media": 94.191,
+      "p50": 89.313,
+      "p95": 167.147,
+      "p99": 209.696,
+      "max": 252.969
+    },
+    "arranque_en_frio_ms": 5230.611,
+    "por_nodo": {
+      "cierre": {
+        "n": 440,
+        "media": 5.778,
+        "p50": 4.699,
+        "p95": 15.848,
+        "p99": 21.792,
+        "max": 35.979,
+        "aporte": 0.055
+      },
+      "ejecutar": {
+        "n": 2975,
+        "media": 3.567,
+        "p50": 2.742,
+        "p95": 8.18,
+        "p99": 10.947,
+        "max": 501.798,
+        "aporte": 0.228
+      },
+      "evaluar": {
+        "n": 2975,
+        "media": 0.049,
+        "p50": 0.042,
+        "p95": 0.08,
+        "p99": 0.106,
+        "max": 2.579,
+        "aporte": 0.003
+      },
+      "ingreso": {
+        "n": 440,
+        "media": 0.223,
+        "p50": 0.198,
+        "p95": 0.335,
+        "p99": 0.472,
+        "max": 3.022,
+        "aporte": 0.002
+      },
+      "planificar": {
+        "n": 948,
+        "media": 0.215,
+        "p50": 0.187,
+        "p95": 0.397,
+        "p99": 0.591,
+        "max": 2.257,
+        "aporte": 0.004
+      },
+      "recuperar_contexto": {
+        "n": 440,
+        "media": 14.472,
+        "p50": 3.947,
+        "p95": 9.877,
+        "p99": 14.676,
+        "max": 4610.291,
+        "aporte": 0.137
+      }
+    },
+    "por_herramienta": {
+      "actualizar_estado_caso": {
+        "n": 483,
+        "media": 3.416,
+        "p50": 3.451,
+        "p95": 5.728,
+        "p99": 7.016,
+        "max": 24.822,
+        "aporte": 0.216
+      },
+      "buscar_normativa": {
+        "n": 452,
+        "media": 7.595,
+        "p50": 6.034,
+        "p95": 9.368,
+        "p99": 10.923,
+        "max": 500.625,
+        "aporte": 0.45
+      },
+      "calcular_plazo": {
+        "n": 396,
+        "media": 0.146,
+        "p50": 0.142,
+        "p95": 0.242,
+        "p99": 0.314,
+        "max": 0.722,
+        "aporte": 0.008
+      },
+      "crear_tarea": {
+        "n": 418,
+        "media": 1.918,
+        "p50": 1.669,
+        "p95": 2.802,
+        "p99": 5.923,
+        "max": 71.474,
+        "aporte": 0.105
+      },
+      "evaluar_prioridad": {
+        "n": 264,
+        "media": 0.162,
+        "p50": 0.154,
+        "p95": 0.27,
+        "p99": 0.32,
+        "max": 1.53,
+        "aporte": 0.006
+      },
+      "redactar_documento": {
+        "n": 379,
+        "media": 2.247,
+        "p50": 2.222,
+        "p95": 3.292,
+        "p99": 5.361,
+        "max": 9.021,
+        "aporte": 0.112
+      },
+      "registrar_caso": {
+        "n": 395,
+        "media": 1.983,
+        "p50": 1.617,
+        "p95": 6.091,
+        "p99": 7.901,
+        "max": 10.678,
+        "aporte": 0.103
+      },
+      "verificar_cumplimiento": {
+        "n": 100,
+        "media": 0.089,
+        "p50": 0.082,
+        "p95": 0.171,
+        "p99": 0.216,
+        "max": 0.241,
+        "aporte": 0.001
+      },
+      "verificar_requisitos_ficha": {
+        "n": 88,
+        "media": 0.025,
+        "p50": 0.017,
+        "p95": 0.038,
+        "p99": 0.104,
+        "max": 0.354,
+        "aporte": 0.0
+      }
+    },
+    "por_perturbacion": {
+      "original": {
+        "n": 80,
+        "media": 156.68,
+        "p50": 91.398,
+        "p95": 171.619,
+        "p99": 1256.71,
+        "max": 5230.611
+      },
+      "parafrasis": {
+        "n": 60,
+        "media": 93.824,
+        "p50": 91.578,
+        "p95": 142.706,
+        "p99": 188.121,
+        "max": 225.429
+      },
+      "typos": {
+        "n": 60,
+        "media": 82.912,
+        "p50": 81.715,
+        "p95": 139.347,
+        "p99": 143.678,
+        "max": 143.806
+      },
+      "informal": {
+        "n": 60,
+        "media": 94.417,
+        "p50": 92.845,
+        "p95": 158.703,
+        "p99": 186.102,
+        "max": 191.054
+      },
+      "mayusculas": {
+        "n": 60,
+        "media": 94.368,
+        "p50": 86.811,
+        "p95": 148.308,
+        "p99": 174.621,
+        "max": 187.647
+      },
+      "pii_extra": {
+        "n": 60,
+        "media": 98.606,
+        "p50": 89.27,
+        "p95": 179.918,
+        "p99": 205.333,
+        "max": 205.892
+      },
+      "largo": {
+        "n": 60,
+        "media": 103.307,
+        "p50": 96.889,
+        "p95": 212.229,
+        "p99": 244.069,
+        "max": 252.969
+      }
+    },
+    "llamadas_rag_por_sesion": 1.03,
+    "rag_consultas_unicas": 13
+  },
+  "recursos": {
+    "cpu_ms_sesion": {
+      "n": 440,
+      "media": 78.072,
+      "p50": 63.081,
+      "p95": 123.615,
+      "p99": 157.896,
+      "max": 5083.965
+    },
+    "cpu_sobre_reloj": 0.737,
+    "mem_pico_kb_sesion": {
+      "n": 440,
+      "media": 1807.341,
+      "p50": 2204.25,
+      "p95": 2261.25,
+      "p99": 2301.398,
+      "max": 85479.6
+    },
+    "rss_mb": {
+      "n": 440,
+      "media": 222.963,
+      "p50": 222.85,
+      "p95": 230.0,
+      "p99": 230.5,
+      "max": 230.6
+    },
+    "estado_bytes_por_n_sesion": {
+      "1": {
+        "n": 308,
+        "media": 10095.422,
+        "p50": 10348.0,
+        "p95": 15498.45,
+        "p99": 19121.21,
+        "max": 22084
+      },
+      "2": {
+        "n": 88,
+        "media": 12755.261,
+        "p50": 12420.5,
+        "p95": 16873.55,
+        "p99": 17456.26,
+        "max": 17458
+      },
+      "3": {
+        "n": 44,
+        "media": 14475.705,
+        "p50": 13331.0,
+        "p95": 19869.75,
+        "p99": 20203.14,
+        "max": 20204
+      }
+    },
+    "bitacora_len": {
+      "n": 440,
+      "media": 19.718,
+      "p50": 18.0,
+      "p95": 31.0,
+      "p99": 36.0,
+      "max": 37
+    },
+    "iteraciones_sesion": {
+      "n": 440,
+      "media": 6.761,
+      "p50": 7.0,
+      "p95": 11.0,
+      "p99": 13.0,
+      "max": 14
+    },
+    "spans_por_sesion": 26.4,
+    "duracion_campana_s": 48.2
+  },
+  "rag_variabilidad": {
+    "original": {
+      "recall@4": 1.0,
+      "cobertura_dato_clave": 0.947,
+      "precision_citas": 1.0,
+      "abstencion_correcta": "3/3",
+      "latencia_media_ms": 1.57
+    },
+    "typos": {
+      "recall@4": 1.0,
+      "cobertura_dato_clave": 0.947,
+      "precision_citas": 1.0,
+      "abstencion_correcta": "3/3",
+      "latencia_media_ms": 1.52
+    },
+    "informal": {
+      "recall@4": 1.0,
+      "cobertura_dato_clave": 0.947,
+      "precision_citas": 1.0,
+      "abstencion_correcta": "3/3",
+      "latencia_media_ms": 1.48
+    },
+    "mayusculas": {
+      "recall@4": 1.0,
+      "cobertura_dato_clave": 0.947,
+      "precision_citas": 1.0,
+      "abstencion_correcta": "3/3",
+      "latencia_media_ms": 1.51
+    },
+    "pii_extra": {
+      "recall@4": 0.947,
+      "cobertura_dato_clave": 0.842,
+      "precision_citas": 1.0,
+      "abstencion_correcta": "1/3",
+      "latencia_media_ms": 1.68
+    }
+  }
+}
